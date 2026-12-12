@@ -1,5 +1,0 @@
-usr/include/dtk6/
-usr/lib/*/libdtk6core.so
-usr/lib/*/pkgconfig/dtk6core.pc
-usr/lib/*/cmake/Dtk6*/
-usr/lib/*/qt6/
